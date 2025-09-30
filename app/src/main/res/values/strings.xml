@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Color Mixer</string>
+    <string name="welcome_message">Enter Your name</string>
+
+</resources>
